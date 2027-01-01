@@ -1,0 +1,12 @@
+{
+  "name": "ai-bridge-onprem",
+  "private": true,
+  "description": "Checks for the on-premise part of the ABAP AI Bridge that run without an SAP system",
+  "scripts": {
+    "lint": "abaplint && abaplint abaplint-750.json",
+    "test": "npm run lint"
+  },
+  "devDependencies": {
+    "@abaplint/cli": "2.120.156"
+  }
+}
