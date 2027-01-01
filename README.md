@@ -15,7 +15,13 @@ Lets the [agent](https://github.com/abap-ai-bridge/ai-bridge-agent) of the ABAP 
 | `ZAIB_AGENT_RUN` | report: run a process |
 | `ZCL_AIB_AGENT_SETUP` | writes a first connection and model |
 
-Standard ABAP is needed because S/4HANA 2023 has no released class that supplies an HTTP destination. Needs [ai-bridge-base](https://github.com/abap-ai-bridge/ai-bridge-base) and [ai-bridge-agent](https://github.com/abap-ai-bridge/ai-bridge-agent). The app for connections and models is in [ai-bridge-fiori](https://github.com/abap-ai-bridge/ai-bridge-fiori).
+| Object in `ZAIB_ADMIN_ONPREM` | Content |
+| --- | --- |
+| `ZCL_AIB_SERVICE_READER_OP` | lets the [maintenance app](https://github.com/abap-ai-bridge/ai-bridge-fiori/blob/main/docs/maintenance-app.md#create-tools-from-a-service-definition) create tools from service definitions in normal customer packages and from those of SAP |
+
+`ZAIB_ADMIN_ONPREM` is optional and only for release 2023 and later. It needs [ai-bridge-fiori](https://github.com/abap-ai-bridge/ai-bridge-fiori), and the class cannot be activated without it. **On older releases leave this package out.**
+
+Standard ABAP is needed for the call because S/4HANA 2023 has no released class that supplies an HTTP destination. Needs [ai-bridge-base](https://github.com/abap-ai-bridge/ai-bridge-base) and [ai-bridge-agent](https://github.com/abap-ai-bridge/ai-bridge-agent). The app for connections and models is in [ai-bridge-fiori](https://github.com/abap-ai-bridge/ai-bridge-fiori).
 
 ## Move from ai-bridge-agent
 
@@ -42,7 +48,7 @@ Own programs call `zcl_aib_agent_onprem=>create( )->run( process = ... input = .
 
 ## Development
 
-Needs Node.js 24, no SAP system: `npm ci`, then `npm run lint`. It checks against 7.58 and 7.50, GitHub Actions runs it on every push. abaplint does not know which classes and function modules of SAP exist in which release, and the package calls SAP functions, so it can only be tested in the system.
+Needs Node.js 24, no SAP system: `npm ci`, then `npm run lint`. It checks everything against 7.58 and `ZAIB_AGENT_ONPREM` also against 7.50, GitHub Actions runs it on every push. abaplint does not know which classes and function modules of SAP exist in which release, and the package calls SAP functions, so it can only be tested in the system.
 
 ## License
 

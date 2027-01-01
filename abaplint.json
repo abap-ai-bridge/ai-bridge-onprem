@@ -17,6 +17,11 @@
       "url": "https://github.com/abap-ai-bridge/ai-bridge-agent",
       "folder": "/deps-agent",
       "files": "/src/zaib_agent_core/**/*.*"
+    },
+    {
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-fiori",
+      "folder": "/deps-fiori",
+      "files": "/src/zaib_base_admin/**/*.*"
     }
   ],
   "syntax": {
