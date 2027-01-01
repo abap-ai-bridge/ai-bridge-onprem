@@ -2,7 +2,7 @@
 
 Lets the [agent](https://github.com/abap-ai-bridge/ai-bridge-agent) of the ABAP AI Bridge call a language model from an on-premise system: SM59 destination, encrypted API key and two reports. The package is in Standard ABAP and does not run in ABAP Cloud.
 
-**Status:** in development, not for production. Runs on ABAP Platform 2023. The syntax is checked against 7.50, but nothing has run below 2023. All repositories: [overview](https://github.com/abap-ai-bridge/ai-bridge-base#repositories).
+**Status:** in development, not for production. Runs on ABAP Platform 2023. The syntax is checked against 7.50, but nothing has run below 2023. All repositories: [overview](https://github.com/abap-ai-bridge/ai-bridge#all-repositories).
 
 **Data leaves the system:** questions and tool results go to the model provider. There is no data filter yet, use demo data only.
 
