@@ -27,7 +27,7 @@ Until January 2027 this package was part of ai-bridge-agent. Their names are unc
 4. Connect `ZAIB_ONPREM` with this repository in abapGit. Small differences in formatting or language are fine. It must not offer to delete or create objects of the package.
 5. Pull ai-bridge-agent.
 
-The move was done on ABAP Platform 2023 in January 2027, nothing was deleted or activated anew. ADT cannot do it there: it reports success when you change the parent package of an existing package, but nothing changes. It worked with a small program that calls SAP's package interface. In SAP GUI the way should be SE21 or SE80: package properties, change mode, field *Superpackage*, and for the single objects of step 1 *Object Directory Entry*. That way has not been tried yet. Check the result in SE21 before you pull.
+The move was done on ABAP Platform 2023 in January 2027, nothing was deleted or created anew. ADT cannot do it there: it reports success when you change the parent package of an existing package, but nothing changes. It worked with a small program that calls SAP's package interface. In SAP GUI the way should be SE21 or SE80: package properties, change mode, field *Superpackage*, and for the single objects of step 1 *Object Directory Entry*. That way has not been tried yet. Check the result in SE21 before you pull.
 
 ## Setup
 
